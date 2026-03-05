@@ -1,0 +1,62 @@
+{
+   "name": "nodejs-express-starter-template",
+   "version": "1.0.0",
+   "description": "A starter template for Node.js REST API with Express.js, ESLint, Prettier, Husky, Winston Logger, and Env Logger.",
+   "main": "src/server.js",
+   "scripts": {
+      "start": "node src/server.js",
+      "dev": "nodemon src/server.js",
+      "test": "jest --runInBand",
+      "test:watch": "jest --watch",
+      "test:coverage": "jest --coverage",
+      "format": "prettier --write .",
+      "format:check": "prettier --check .",
+      "lint": "eslint .",
+      "lint:fix": "eslint . --fix",
+      "audit": "npm audit",
+      "audit:fix": "npm audit fix",
+      "audit:fix:force": "npm audit fix --force",
+      "prepare": "husky"
+   },
+   "keywords": [
+      "starter-template",
+      "nodejs",
+      "expressjs",
+      "rest-api",
+      "enterprise",
+      "backend",
+      "eslint",
+      "prettier",
+      "husky",
+      "winston",
+      "env-logger"
+   ],
+   "author": "Srikanth Ambal Dhage",
+   "license": "ISC",
+   "type": "module",
+   "dependencies": {
+      "cors": "^2.8.6",
+      "dotenv": "^17.3.1",
+      "express": "^5.2.1",
+      "joi": "^18.0.2",
+      "winston": "^3.19.0",
+      "winston-daily-rotate-file": "^5.0.0"
+   },
+   "devDependencies": {
+      "@eslint/js": "^10.0.1",
+      "eslint": "^10.0.1",
+      "eslint-config-prettier": "^10.1.8",
+      "eslint-plugin-prettier": "^5.5.5",
+      "globals": "^17.3.0",
+      "husky": "^9.1.7",
+      "lint-staged": "^16.2.7",
+      "nodemon": "^3.1.14",
+      "prettier": "3.8.1"
+   },
+   "lint-staged": {
+      "*.{js,json,md}": [
+         "eslint --fix",
+         "prettier --write"
+      ]
+   }
+}
